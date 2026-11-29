@@ -28,7 +28,7 @@ npx serve .
 
 ## Deploy
 
-Suba o repositório no GitHub e importe na [Vercel](https://vercel.com). Não precisa de configuração.
+https://santzzdashboard.vercel.app/
 
 ## Autor
 
